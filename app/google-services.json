@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090607953823",
+    "project_id": "eduflow-4700f",
+    "storage_bucket": "eduflow-4700f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090607953823:android:4fe9dde8fde8248ea76faa",
+        "android_client_info": {
+          "package_name": "com.example.a209516_afnannaufal_drnazatul_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmiNh_KQfUtnFpCV0VZxeqXX8YnlBBYzw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
